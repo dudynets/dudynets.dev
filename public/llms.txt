@@ -1,10 +1,10 @@
 # Oleksandr Dudynets
 
-> Angular & Ionic Developer — a frontend engineer based in Lviv, Ukraine.
+> Mobile & Web Developer — a frontend engineer based in Lviv, Ukraine.
 
-I am a frontend engineer at [Clover](https://clovercollab.com/), contributing to a platform that simplifies collaboration between businesses and their supply chain partners.
+I build and maintain my own mobile apps. Currently focused on [Love Counter](https://get.lovecounter.pp.ua/), an app that helps couples track how long they’ve been together, with 300K+ MAU and 2.8M total users.
 
-I also build and maintain my own mobile apps. Currently focused on the [Love Counter](https://get.lovecounter.pp.ua/) app with 300K+ MAU and 2M+ total users.
+I also work as a frontend engineer at [Clover](https://clovercollab.com/), helping build its collaboration platform for businesses and their supply chain partners.
 
 You can reach me on [Telegram](https://t.me/dudynets/), via [email](mailto:hello@dudynets.dev), or view my other projects on [GitHub](https://github.com/dudynets/).
 
