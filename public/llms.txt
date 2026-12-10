@@ -2,7 +2,7 @@
 
 > Mobile & Web Developer — a frontend engineer based in Lviv, Ukraine.
 
-I build and maintain my own mobile apps. Currently focused on [Love Counter](https://get.lovecounter.pp.ua/), an app that helps couples track how long they’ve been together, with 300K+ MAU and 3M+ total users.
+I build and maintain my own mobile apps. Currently focused on [Love Counter](https://lovecounter.app/), an app that helps couples track how long they’ve been together, with 300K+ MAU and 3M+ total users.
 
 I also work as a frontend engineer at [Clover](https://clovercollab.com/), helping build its collaboration platform for businesses and their supply chain partners.
 
@@ -10,7 +10,7 @@ You can reach me on [Telegram](https://t.me/dudynets/), via [email](mailto:hello
 
 ## Apps
 
-- [Love Counter](https://get.lovecounter.pp.ua/): Track how long you've been together.
+- [Love Counter](https://lovecounter.app/): Track how long you've been together.
 - [Tea Hub](https://teahub.pp.ua/): Hundreds of tea recipes and a brewing timer.
 
 ## Websites
